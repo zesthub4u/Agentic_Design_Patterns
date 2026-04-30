@@ -4,129 +4,97 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shop — Hare Krishna Divine Store</title>
-<meta name="description" content="Browse our full range of devotional books, incense, clothing, deity items, japa beads, kirtan instruments and more.">
+<meta name="description" content="Browse devotional books, incense, clothing, deity items, japa beads, kirtan instruments and more — at cost price for the Vaishnava community.">
 <link rel="stylesheet" href="css/style.css">
+<style>
+  .announce{background:var(--saffron);color:#fff;text-align:center;padding:.45rem 1rem;font-size:.8rem;letter-spacing:.3px;}
+</style>
 </head>
 <body>
 
-<div class="nav-announce">
-  🙏 Non-profit store — 100% of proceeds support <strong>Hare Krishna Temple Melbourne</strong> &amp; devotees in need &nbsp;|&nbsp; Free shipping over A$120
+<div class="announce">
+  Pure Seva Store &nbsp;◆&nbsp; Items priced at cost &nbsp;◆&nbsp; Free shipping over A$120
 </div>
 <nav class="navbar">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo">
-      <svg class="logo-svg" width="46" height="46" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-        <ellipse cx="50" cy="68" rx="6" ry="16" fill="#C05A00" opacity=".6"/>
-        <ellipse cx="50" cy="68" rx="6" ry="16" fill="#C05A00" opacity=".6" transform="rotate(60 50 50)"/>
-        <ellipse cx="50" cy="68" rx="6" ry="16" fill="#C05A00" opacity=".6" transform="rotate(120 50 50)"/>
-        <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(30 50 50)"/>
-        <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(90 50 50)"/>
-        <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(150 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(0 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(72 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(144 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(216 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(288 50 50)"/>
-        <circle cx="50" cy="50" r="13" fill="#D4AF37"/>
-        <circle cx="50" cy="50" r="9" fill="#F0C040"/>
-        <text x="50" y="55" text-anchor="middle" font-size="11" fill="#8B3A00" font-family="serif" font-weight="bold">ॐ</text>
-      </svg>
+      <img src="assets/lotus-logo.svg" alt="Lotus" width="52" height="52" style="flex-shrink:0;">
       <div class="logo-text">
         <span class="logo-name">Hare Krishna Divine Store</span>
-        <span class="logo-sub">Point Cook · Victoria · Australia</span>
+        <span class="logo-sub">Pure Seva · Point Cook · Australia</span>
       </div>
     </a>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="shop.html" class="active">Shop</a></li>
-      <li><a href="about.html">Our Mission</a></li>
+      <li><a href="about.html">Our Seva</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <div class="nav-actions">
-      <a href="cart.html" class="cart-icon-btn" aria-label="Cart">🛒<span class="cart-badge">0</span></a>
+      <a href="cart.html" class="cart-icon-btn" aria-label="Cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-badge">0</span>
+      </a>
       <button class="hamburger"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
 
-<!-- PAGE HERO -->
 <div class="page-hero">
-  <h1>Our <span style="color:var(--gold-light)">Divine</span> Store</h1>
-  <p>55+ devotional products — books, incense, clothing, deity items, instruments &amp; more</p>
+  <h1>The <span style="color:var(--gold-light)">Divine</span> Store</h1>
+  <p>55+ devotional items at cost price — for every Vaishnava devotee</p>
 </div>
 
-<!-- SHOP LAYOUT -->
 <div class="shop-wrap">
-
-  <!-- SIDEBAR -->
   <aside class="sidebar">
-    <!-- Search -->
     <div class="search-wrap">
-      <span class="search-icon">🔍</span>
-      <input type="text" id="search-input" placeholder="Search products…">
+      <span class="search-icon">◎</span>
+      <input type="text" id="search-input" placeholder="Search items…">
     </div>
-
-    <!-- Categories -->
     <div class="filter-box">
-      <h3>Categories <button class="clear-btn" id="clear-filters">Clear all</button></h3>
-      <div id="cat-filters"><!-- rendered by main.js --></div>
+      <h3>Categories <button class="clear-btn" id="clear-filters">Clear</button></h3>
+      <div id="cat-filters"></div>
     </div>
-
-    <!-- Sort (mobile visible here too) -->
     <div class="filter-box">
       <h3>Sort by</h3>
       <select id="sort-sel" class="sort-sel" style="width:100%;border-radius:8px;">
         <option value="default">Default</option>
         <option value="popular">Most Popular</option>
-        <option value="price-asc">Price: Low → High</option>
-        <option value="price-desc">Price: High → Low</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
         <option value="name">Name A–Z</option>
       </select>
     </div>
-
-    <!-- Cause reminder -->
-    <div style="background:linear-gradient(135deg,#FFF3E0,#FFE0B2);border-radius:14px;padding:1.1rem;text-align:center;border:1px solid #FFCC80;">
-      <div style="font-size:1.8rem;margin-bottom:.4rem">🛕</div>
-      <p style="font-size:.8rem;color:#5C3D2E;line-height:1.5"><strong>Every purchase helps.</strong><br>All profits go to Hare Krishna Temple Melbourne &amp; supporting devotees in need.</p>
-      <a href="about.html" style="font-size:.78rem;color:var(--saffron);font-weight:700;">Learn more →</a>
+    <div style="background:linear-gradient(135deg,#FFF3E0,#FFE8CC);border-radius:14px;padding:1.25rem;text-align:center;border:1px solid #FFCC80;">
+      <img src="assets/lotus-logo.svg" alt="" width="52" height="52" style="margin-bottom:.4rem;">
+      <p style="font-size:.8rem;color:#5C3D2E;line-height:1.6;margin-bottom:.6rem;">
+        <strong>Pure Seva Pricing</strong><br>
+        Every price here covers only the cost of sourcing and shipping. Nothing more. This is service.
+      </p>
+      <a href="about.html" style="font-size:.78rem;color:var(--saffron);font-weight:700;">Our Story →</a>
     </div>
   </aside>
 
-  <!-- PRODUCT GRID -->
   <main>
     <div class="shop-toolbar">
       <span class="result-count" id="result-count">Loading…</span>
-      <select id="sort-sel-top" class="sort-sel" style="display:none"></select>
     </div>
-    <div class="products-grid" id="products-grid">
-      <!-- Rendered by main.js -->
-    </div>
+    <div class="products-grid" id="products-grid"></div>
   </main>
-
 </div>
 
-<!-- FOOTER -->
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <div class="nav-logo">
-          <svg width="38" height="38" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-            <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(30 50 50)"/>
-            <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(90 50 50)"/>
-            <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(150 50 50)"/>
-            <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(0 50 50)"/>
-            <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(72 50 50)"/>
-            <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(144 50 50)"/>
-            <circle cx="50" cy="50" r="11" fill="#D4AF37"/>
-            <text x="50" y="55" text-anchor="middle" font-size="11" fill="#8B3A00" font-family="serif">ॐ</text>
-          </svg>
+        <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.9rem;">
+          <img src="assets/lotus-logo.svg" alt="Lotus" width="42" height="42">
           <div class="logo-text">
-            <span class="logo-name">Hare Krishna Divine Store</span>
-            <span class="logo-sub">Point Cook · VIC · Australia</span>
+            <span class="logo-name" style="color:#FF9933;">Hare Krishna Divine Store</span>
+            <span class="logo-sub" style="color:rgba(255,255,255,.4);">Pure Seva · Point Cook · Australia</span>
           </div>
         </div>
-        <p>A non-profit devotional store. All proceeds support Hare Krishna Temple Melbourne and devotees in need.</p>
+        <p>Pure seva store — items at cost for the Vaishnava community. Zero profit retained.</p>
       </div>
       <div class="footer-col"><h4>Categories</h4><ul>
         <li><a href="shop.html?cat=books">Sacred Books</a></li>
@@ -138,22 +106,21 @@
         <li><a href="shop.html?cat=art">Art &amp; Gifts</a></li>
         <li><a href="shop.html?cat=spices">Spices &amp; Prasad</a></li>
       </ul></div>
-      <div class="footer-col"><h4>Info</h4><ul>
-        <li><a href="about.html">Our Mission</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-        <li><a href="contact.html#shipping">Shipping Info</a></li>
+      <div class="footer-col"><h4>Information</h4><ul>
+        <li><a href="about.html">Our Seva</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html#shipping">Shipping</a></li>
         <li><a href="cart.html">My Cart</a></li>
       </ul></div>
       <div class="footer-col"><h4>Contact</h4><ul>
         <li><a href="mailto:info@hkdivinestore.com.au">info@hkdivinestore.com.au</a></li>
         <li><a href="contact.html">Point Cook, VIC 3030</a></li>
-        <li style="margin-top:.75rem"><a href="https://harekrishnamelbourne.com.au" target="_blank">🛕 Temple Melbourne</a></li>
       </ul></div>
     </div>
-    <div class="footer-mantra">🙏 Hare Krishna Hare Krishna · Krishna Krishna Hare Hare · Hare Rama Hare Rama · Rama Rama Hare Hare 🙏</div>
+    <div class="footer-mantra">◈ &nbsp; Hare Krishna Hare Krishna · Krishna Krishna Hare Hare · Hare Rama Hare Rama · Rama Rama Hare Hare &nbsp; ◈</div>
     <div class="footer-bottom">
-      <span>© 2025 Hare Krishna Divine Store · Point Cook VIC Australia</span>
-      <span>Non-Profit · All funds to good cause</span>
+      <span>© 2025 Hare Krishna Divine Store</span>
+      <span>Pure Seva · Zero Profit · For the Vaishnava Community</span>
     </div>
   </div>
 </footer>
