@@ -3,54 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hare Krishna Divine Store — Point Cook, VIC</title>
-<meta name="description" content="Devotional books, incense, deity items, clothing & more. Non-profit store — all proceeds support Hare Krishna Temple Melbourne. Shipping across Australia & New Zealand.">
+<title>Hare Krishna Divine Store — Devotional Goods · Point Cook, VIC</title>
+<meta name="description" content="Pure seva devotional store. Sacred books, incense, deity items, clothing and more — priced at cost for the Vaishnava community. Ships across Australia and New Zealand.">
 <link rel="stylesheet" href="css/style.css">
+<style>
+  .announce{background:var(--saffron);color:#fff;text-align:center;padding:.45rem 1rem;font-size:.8rem;letter-spacing:.3px;}
+  .promise-section{padding:4rem 1.5rem;background:linear-gradient(135deg,#FFF8F0,#FFF3E0);}
+  .promise-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.5rem;margin-top:2rem;}
+  .promise-card{background:#fff;border-radius:14px;padding:1.75rem 1.25rem;text-align:center;border:1px solid #F5ECD8;transition:all .3s;}
+  .promise-card:hover{transform:translateY(-4px);box-shadow:0 8px 30px rgba(44,24,16,.1);border-color:#E8720C;}
+  .promise-icon{font-size:2.5rem;margin-bottom:.75rem;}
+  .promise-card h4{font-size:1rem;margin-bottom:.4rem;}
+  .promise-card p{font-size:.82rem;color:#9C7055;line-height:1.55;}
+  .divider{display:flex;align-items:center;gap:1rem;margin:2.5rem 0;}
+  .divider::before,.divider::after{content:'';flex:1;height:1px;background:var(--border);}
+  .divider span{color:var(--gold);font-size:1.1rem;white-space:nowrap;}
+</style>
 </head>
 <body>
 
-<!-- NAVBAR -->
-<div class="nav-announce">
-  🙏 Non-profit store — 100% of proceeds support <strong>Hare Krishna Temple Melbourne</strong> &amp; devotees in need &nbsp;|&nbsp; Free shipping over A$120
+<!-- ANNOUNCE BAR -->
+<div class="announce">
+  Pure Seva Store &nbsp;◆&nbsp; Devotional items priced at cost &nbsp;◆&nbsp; Serving the Vaishnava community &nbsp;◆&nbsp; Free shipping over A$120
 </div>
+
+<!-- NAVBAR -->
 <nav class="navbar">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo">
-      <svg class="logo-svg" width="46" height="46" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-        <ellipse cx="50" cy="68" rx="6" ry="16" fill="#C05A00" opacity=".6"/>
-        <ellipse cx="50" cy="68" rx="6" ry="16" fill="#C05A00" opacity=".6" transform="rotate(60 50 50)"/>
-        <ellipse cx="50" cy="68" rx="6" ry="16" fill="#C05A00" opacity=".6" transform="rotate(120 50 50)"/>
-        <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(30 50 50)"/>
-        <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(90 50 50)"/>
-        <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(150 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(0 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(72 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(144 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(216 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(288 50 50)"/>
-        <circle cx="50" cy="50" r="13" fill="#D4AF37"/>
-        <circle cx="50" cy="50" r="9" fill="#F0C040"/>
-        <text x="50" y="55" text-anchor="middle" font-size="11" fill="#8B3A00" font-family="serif" font-weight="bold">ॐ</text>
-      </svg>
+      <img src="assets/lotus-logo.svg" alt="Lotus" width="52" height="52" style="flex-shrink:0;">
       <div class="logo-text">
         <span class="logo-name">Hare Krishna Divine Store</span>
-        <span class="logo-sub">Point Cook · Victoria · Australia</span>
+        <span class="logo-sub">Pure Seva · Point Cook · Australia</span>
       </div>
     </a>
     <ul class="nav-links">
       <li><a href="index.html" class="active">Home</a></li>
       <li><a href="shop.html">Shop</a></li>
-      <li><a href="about.html">Our Mission</a></li>
+      <li><a href="about.html">Our Seva</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <div class="nav-actions">
       <a href="cart.html" class="cart-icon-btn" aria-label="Cart">
-        🛒
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
         <span class="cart-badge">0</span>
       </a>
-      <button class="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
@@ -58,47 +56,35 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-content">
-    <div class="hero-badge">✨ Non-Profit · Devotion in Every Product</div>
+    <div class="hero-badge">◆ Pure Seva · Zero Profit · For Devotees</div>
     <h1>Hare Krishna<br>Divine Store</h1>
     <p class="hero-subtitle">
-      Sacred books, deity items, incense, clothing, kirtan instruments and more —
-      lovingly sourced for devotees across Australia &amp; New Zealand.
-      Every purchase goes directly to supporting the Hare Krishna Temple Melbourne.
+      Sacred books, deity items, incense, kirtan instruments, clothing and more —
+      lovingly sourced and offered at cost to devotees across Australia &amp; New Zealand.
+      This is pure service to the Vaishnava community.
     </p>
     <div class="hero-btns">
-      <a href="shop.html" class="btn btn-white">Shop Now →</a>
-      <a href="about.html" class="btn btn-outline-white">Our Mission</a>
+      <a href="shop.html" class="btn btn-white">Browse the Store</a>
+      <a href="about.html" class="btn btn-outline-white">Our Seva</a>
     </div>
     <div class="hero-stats">
-      <div class="hero-stat">
-        <div class="num">55+</div>
-        <div class="lbl">Products</div>
-      </div>
-      <div class="hero-stat">
-        <div class="num">AUS &amp; NZ</div>
-        <div class="lbl">Shipping</div>
-      </div>
-      <div class="hero-stat">
-        <div class="num">100%</div>
-        <div class="lbl">Non-Profit</div>
-      </div>
-      <div class="hero-stat">
-        <div class="num">🙏</div>
-        <div class="lbl">With Love</div>
-      </div>
+      <div class="hero-stat"><div class="num">55+</div><div class="lbl">Products</div></div>
+      <div class="hero-stat"><div class="num">AUS &amp; NZ</div><div class="lbl">Shipping</div></div>
+      <div class="hero-stat"><div class="num">Zero</div><div class="lbl">Profit Kept</div></div>
+      <div class="hero-stat"><div class="num">Pure</div><div class="lbl">Seva</div></div>
     </div>
   </div>
 </section>
 
-<!-- MISSION STRIP -->
+<!-- SEVA STRIP -->
 <div class="mission-strip">
   <div class="container">
-    <div class="mission-icon">🛕</div>
+    <div class="mission-icon">◈</div>
     <div class="mission-text">
-      <h3>Everything goes to a good cause</h3>
-      <p>We are a non-profit devotional store. All funds raised support <strong>Hare Krishna Temple Melbourne</strong> and help devotees who cannot afford essential spiritual items.</p>
+      <h3>Pure Service — Nothing More</h3>
+      <p>Items are priced only to cover the cost of sourcing and shipping. We keep nothing. This store exists solely to make devotional goods accessible to every Vaishnava.</p>
     </div>
-    <a href="about.html" class="btn btn-outline-white btn-sm">Learn More</a>
+    <a href="about.html" class="btn btn-outline-white btn-sm">Read More</a>
   </div>
 </div>
 
@@ -107,7 +93,7 @@
   <div class="container">
     <span class="section-label">Browse by Category</span>
     <h2 class="section-title">What are you looking for?</h2>
-    <p class="section-sub">From sacred scriptures to kirtan instruments — everything a devotee needs, under one roof.</p>
+    <p class="section-sub">Everything a devotee needs for their practice — sourced with care, offered at cost.</p>
     <div class="categories-grid">
       <a href="shop.html?cat=books"    class="cat-card reveal"><div class="cat-icon">📚</div><div class="cat-name">Sacred Books</div><div class="cat-count">10 items</div></a>
       <a href="shop.html?cat=incense"  class="cat-card reveal"><div class="cat-icon">🪔</div><div class="cat-name">Incense &amp; Aromatics</div><div class="cat-count">7 items</div></a>
@@ -126,80 +112,64 @@
   <div class="container">
     <div class="section-header">
       <div>
-        <span class="section-label">Hand-Picked for You</span>
-        <h2 class="section-title" style="text-align:left">Featured Products</h2>
+        <span class="section-label">Hand-Picked for Devotees</span>
+        <h2 class="section-title" style="text-align:left">Featured Items</h2>
       </div>
-      <a href="shop.html" class="btn btn-outline btn-sm">View All →</a>
+      <a href="shop.html" class="btn btn-outline btn-sm">View All Items →</a>
     </div>
-    <div class="products-grid" id="featured-grid">
-      <!-- Rendered by main.js -->
-    </div>
+    <div class="products-grid" id="featured-grid"></div>
   </div>
 </section>
 
-<!-- DONATION CTA -->
-<section class="donation-cta">
+<!-- OUR PROMISE -->
+<section class="promise-section">
   <div class="container">
-    <span class="section-label" style="color:var(--text-medium)">Give with Love</span>
-    <h2>Support Hare Krishna Temple Melbourne</h2>
-    <p>
-      Beyond your purchases, you can make a direct donation to help fund temple programs,
-      feed devotees prasad, and support those who cannot afford spiritual items.
-    </p>
-    <div class="donation-pills">
-      <button class="d-pill" onclick="this.classList.toggle('active')">A$5</button>
-      <button class="d-pill" onclick="this.classList.toggle('active')">A$10</button>
-      <button class="d-pill" onclick="this.classList.toggle('active')">A$25</button>
-      <button class="d-pill" onclick="this.classList.toggle('active')">A$50</button>
-      <button class="d-pill" onclick="this.classList.toggle('active')">A$100</button>
+    <span class="section-label">Our Commitment to You</span>
+    <h2 class="section-title">The <span>Seva Promise</span></h2>
+    <p class="section-sub">This store was built on one principle — serve devotees with love, ask nothing in return.</p>
+    <div class="promise-grid">
+      <div class="promise-card reveal">
+        <div class="promise-icon">◈</div>
+        <h4>At-Cost Pricing</h4>
+        <p>Every price reflects only the cost of sourcing the item and shipping it to Australia. Not a rupee more.</p>
+      </div>
+      <div class="promise-card reveal">
+        <div class="promise-icon">◇</div>
+        <h4>Zero Personal Profit</h4>
+        <p>We keep nothing for ourselves. Any surplus goes directly to helping devotees who cannot afford spiritual items.</p>
+      </div>
+      <div class="promise-card reveal">
+        <div class="promise-icon">✦</div>
+        <h4>Genuine Quality</h4>
+        <p>We carry only what we ourselves use and trust. Every product is chosen with devotion and care.</p>
+      </div>
+      <div class="promise-card reveal">
+        <div class="promise-icon">❀</div>
+        <h4>For Every Devotee</h4>
+        <p>Our goal is simple — make devotional practice accessible to every Vaishnava in Australia and New Zealand.</p>
+      </div>
     </div>
-    <p style="font-size:.85rem;color:var(--text-medium);margin-bottom:1.5rem">Or add a donation amount at checkout with any purchase.</p>
-    <a href="cart.html" class="btn btn-primary">Donate at Checkout 🙏</a>
   </div>
 </section>
 
 <!-- SHIPPING BAR -->
 <div class="shipping-bar">
   <div class="container">
-    <div class="ship-item">
-      <span class="si">📦</span>
-      <div>
-        <strong>Fast Shipping</strong>
-        <span>Australia &amp; New Zealand</span>
-      </div>
-    </div>
-    <div class="ship-item">
-      <span class="si">🚚</span>
-      <div>
-        <strong>Free over A$120</strong>
-        <span>Flat rate A$9.95 below</span>
-      </div>
-    </div>
-    <div class="ship-item">
-      <span class="si">💳</span>
-      <div>
-        <strong>3 Payment Options</strong>
-        <span>Square · PayPal · Stripe</span>
-      </div>
-    </div>
-    <div class="ship-item">
-      <span class="si">🙏</span>
-      <div>
-        <strong>100% Non-Profit</strong>
-        <span>All funds to good cause</span>
-      </div>
-    </div>
+    <div class="ship-item"><span class="si">📦</span><div><strong>Fast Shipping</strong><span>Australia &amp; New Zealand</span></div></div>
+    <div class="ship-item"><span class="si">🚚</span><div><strong>Free over A$120</strong><span>Flat rate A$9.95 below</span></div></div>
+    <div class="ship-item"><span class="si">💳</span><div><strong>3 Payment Options</strong><span>Square · PayPal · Stripe</span></div></div>
+    <div class="ship-item"><span class="si">◈</span><div><strong>Zero Profit</strong><span>Pure seva pricing</span></div></div>
   </div>
 </div>
 
 <!-- NEWSLETTER -->
 <section class="newsletter">
   <div class="container">
-    <h3>Stay Connected with the Devotional Community</h3>
-    <p>Get updates on new products, festival offerings and temple news.</p>
+    <h3>Stay Connected with the Community</h3>
+    <p>New products, festival specials and seva updates — delivered to your inbox.</p>
     <form class="nl-form" id="nl-form">
       <input type="email" placeholder="Your email address" required>
-      <button type="submit" class="btn btn-primary">Subscribe 🙏</button>
+      <button type="submit" class="btn btn-primary">Subscribe</button>
     </form>
   </div>
 </section>
@@ -209,61 +179,41 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <div class="nav-logo">
-          <svg width="38" height="38" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-            <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(30 50 50)"/>
-            <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(90 50 50)"/>
-            <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(150 50 50)"/>
-            <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(0 50 50)"/>
-            <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(72 50 50)"/>
-            <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(144 50 50)"/>
-            <circle cx="50" cy="50" r="11" fill="#D4AF37"/>
-            <text x="50" y="55" text-anchor="middle" font-size="11" fill="#8B3A00" font-family="serif">ॐ</text>
-          </svg>
+        <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.9rem;">
+          <img src="assets/lotus-logo.svg" alt="Lotus" width="42" height="42">
           <div class="logo-text">
-            <span class="logo-name">Hare Krishna Divine Store</span>
-            <span class="logo-sub">Point Cook · VIC · Australia</span>
+            <span class="logo-name" style="color:#FF9933;">Hare Krishna Divine Store</span>
+            <span class="logo-sub" style="color:rgba(255,255,255,.4);">Pure Seva · Point Cook · Australia</span>
           </div>
         </div>
-        <p>A non-profit devotional store serving the Hare Krishna community across Australia &amp; New Zealand. All proceeds support Hare Krishna Temple Melbourne and devotees in need.</p>
+        <p>A pure seva store for the Vaishnava community. Items priced only to cover sourcing and shipping costs. Zero profit retained — pure service to devotees across Australia &amp; New Zealand.</p>
       </div>
-      <div class="footer-col">
-        <h4>Shop</h4>
-        <ul>
-          <li><a href="shop.html?cat=books">Sacred Books</a></li>
-          <li><a href="shop.html?cat=incense">Incense &amp; Aromatics</a></li>
-          <li><a href="shop.html?cat=clothing">Devotional Clothing</a></li>
-          <li><a href="shop.html?cat=deity">Deity &amp; Puja Items</a></li>
-          <li><a href="shop.html?cat=japa">Japa &amp; Meditation</a></li>
-          <li><a href="shop.html?cat=kirtan">Kirtan Instruments</a></li>
-          <li><a href="shop.html?cat=art">Art &amp; Gifts</a></li>
-          <li><a href="shop.html?cat=spices">Spices &amp; Prasad</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Info</h4>
-        <ul>
-          <li><a href="about.html">Our Mission</a></li>
-          <li><a href="about.html#temple">Hare Krishna Temple</a></li>
-          <li><a href="contact.html">Contact Us</a></li>
-          <li><a href="contact.html#shipping">Shipping Info</a></li>
-          <li><a href="cart.html">My Cart</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="mailto:info@hkdivinestore.com.au">info@hkdivinestore.com.au</a></li>
-          <li><a href="tel:+61300000000">+61 3 0000 0000</a></li>
-          <li><a href="contact.html">Point Cook, VIC 3030</a></li>
-          <li style="margin-top:.75rem"><a href="https://harekrishnamelbourne.com.au" target="_blank">🛕 Temple Melbourne</a></li>
-        </ul>
-      </div>
+      <div class="footer-col"><h4>Shop</h4><ul>
+        <li><a href="shop.html?cat=books">Sacred Books</a></li>
+        <li><a href="shop.html?cat=incense">Incense &amp; Aromatics</a></li>
+        <li><a href="shop.html?cat=clothing">Devotional Clothing</a></li>
+        <li><a href="shop.html?cat=deity">Deity &amp; Puja Items</a></li>
+        <li><a href="shop.html?cat=japa">Japa &amp; Meditation</a></li>
+        <li><a href="shop.html?cat=kirtan">Kirtan Instruments</a></li>
+        <li><a href="shop.html?cat=art">Art &amp; Gifts</a></li>
+        <li><a href="shop.html?cat=spices">Spices &amp; Prasad</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Information</h4><ul>
+        <li><a href="about.html">Our Seva</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="contact.html#shipping">Shipping Info</a></li>
+        <li><a href="cart.html">My Cart</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul>
+        <li><a href="mailto:info@hkdivinestore.com.au">info@hkdivinestore.com.au</a></li>
+        <li><a href="tel:+61300000000">+61 3 0000 0000</a></li>
+        <li><a href="contact.html">Point Cook, VIC 3030</a></li>
+      </ul></div>
     </div>
-    <div class="footer-mantra">🙏 Hare Krishna Hare Krishna · Krishna Krishna Hare Hare · Hare Rama Hare Rama · Rama Rama Hare Hare 🙏</div>
+    <div class="footer-mantra">◈ &nbsp; Hare Krishna Hare Krishna · Krishna Krishna Hare Hare · Hare Rama Hare Rama · Rama Rama Hare Hare &nbsp; ◈</div>
     <div class="footer-bottom">
       <span>© 2025 Hare Krishna Divine Store · Point Cook VIC Australia</span>
-      <span>Non-Profit · ABN: 00 000 000 000</span>
+      <span>Pure Seva · Zero Profit · For the Vaishnava Community</span>
     </div>
   </div>
 </footer>

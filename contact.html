@@ -3,71 +3,57 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Contact Us — Hare Krishna Divine Store</title>
-<meta name="description" content="Contact Hare Krishna Divine Store. Based in Point Cook, Victoria. Shipping Australia & New Zealand.">
+<title>Contact — Hare Krishna Divine Store</title>
+<meta name="description" content="Contact Hare Krishna Divine Store — based in Point Cook, Victoria. Shipping across Australia and New Zealand.">
 <link rel="stylesheet" href="css/style.css">
+<style>
+  .announce{background:var(--saffron);color:#fff;text-align:center;padding:.45rem 1rem;font-size:.8rem;}
+</style>
 </head>
 <body>
 
-<div class="nav-announce">
-  🙏 Non-profit store — 100% of proceeds support <strong>Hare Krishna Temple Melbourne</strong> &amp; devotees in need
-</div>
+<div class="announce">Pure Seva Store &nbsp;◆&nbsp; Items at cost &nbsp;◆&nbsp; Ships across Australia &amp; NZ</div>
 <nav class="navbar">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo">
-      <svg class="logo-svg" width="46" height="46" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-        <ellipse cx="50" cy="68" rx="6" ry="16" fill="#C05A00" opacity=".6"/>
-        <ellipse cx="50" cy="68" rx="6" ry="16" fill="#C05A00" opacity=".6" transform="rotate(60 50 50)"/>
-        <ellipse cx="50" cy="68" rx="6" ry="16" fill="#C05A00" opacity=".6" transform="rotate(120 50 50)"/>
-        <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(30 50 50)"/>
-        <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(90 50 50)"/>
-        <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(150 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(0 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(72 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(144 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(216 50 50)"/>
-        <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(288 50 50)"/>
-        <circle cx="50" cy="50" r="13" fill="#D4AF37"/>
-        <circle cx="50" cy="50" r="9" fill="#F0C040"/>
-        <text x="50" y="55" text-anchor="middle" font-size="11" fill="#8B3A00" font-family="serif" font-weight="bold">ॐ</text>
-      </svg>
+      <img src="assets/lotus-logo.svg" alt="Lotus" width="52" height="52" style="flex-shrink:0;">
       <div class="logo-text">
         <span class="logo-name">Hare Krishna Divine Store</span>
-        <span class="logo-sub">Point Cook · Victoria · Australia</span>
+        <span class="logo-sub">Pure Seva · Point Cook · Australia</span>
       </div>
     </a>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="shop.html">Shop</a></li>
-      <li><a href="about.html">Our Mission</a></li>
+      <li><a href="about.html">Our Seva</a></li>
       <li><a href="contact.html" class="active">Contact</a></li>
     </ul>
     <div class="nav-actions">
-      <a href="cart.html" class="cart-icon-btn" aria-label="Cart">🛒<span class="cart-badge">0</span></a>
+      <a href="cart.html" class="cart-icon-btn" aria-label="Cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-badge">0</span>
+      </a>
       <button class="hamburger"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
 
-<!-- PAGE HERO -->
 <div class="page-hero">
   <h1>Get in Touch</h1>
-  <p>We'd love to hear from you — questions, orders, feedback or just to say Hare Krishna!</p>
+  <p>We'd love to hear from you — questions, orders, feedback or just a kind word.</p>
 </div>
 
-<!-- CONTACT CONTENT -->
 <div class="contact-wrap">
-
   <div class="contact-grid">
 
     <!-- FORM -->
     <div>
       <span class="section-label" style="text-align:left;display:block;margin-bottom:.4rem">Send a Message</span>
-      <h2 style="font-size:1.6rem;margin-bottom:1.25rem;">We'll reply within 24 hours</h2>
+      <h2 style="font-size:1.6rem;margin-bottom:1.25rem;">We reply within 24 hours</h2>
       <form id="contact-form">
         <div class="form-group">
           <label>Your Name</label>
-          <input type="text" placeholder="Prabhu / Mataji…" required>
+          <input type="text" placeholder="Your name" required>
         </div>
         <div class="form-group">
           <label>Email Address</label>
@@ -79,18 +65,16 @@
             <option>Order Enquiry</option>
             <option>Product Question</option>
             <option>Shipping &amp; Delivery</option>
-            <option>Donation / Temple Support</option>
+            <option>Supporting a Devotee in Need</option>
             <option>Feedback</option>
             <option>Other</option>
           </select>
         </div>
         <div class="form-group">
           <label>Message</label>
-          <textarea placeholder="Hare Krishna! How can we help you…" required></textarea>
+          <textarea placeholder="How can we help you?" required></textarea>
         </div>
-        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
-          Send Message 🙏
-        </button>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message</button>
       </form>
     </div>
 
@@ -100,67 +84,43 @@
       <h2 style="font-size:1.6rem;margin-bottom:1.25rem;">Find Us</h2>
 
       <div class="info-card">
-        <div class="info-icon">📍</div>
-        <div>
-          <strong>Location</strong>
-          <span>Point Cook, Victoria 3030<br>Australia</span>
-        </div>
+        <div class="info-icon">◈</div>
+        <div><strong>Location</strong><span>Point Cook, Victoria 3030<br>Australia</span></div>
       </div>
-
       <div class="info-card">
-        <div class="info-icon">📧</div>
-        <div>
-          <strong>Email</strong>
-          <span><a href="mailto:info@hkdivinestore.com.au" style="color:var(--saffron)">info@hkdivinestore.com.au</a></span>
-        </div>
+        <div class="info-icon">✉</div>
+        <div><strong>Email</strong><span><a href="mailto:info@hkdivinestore.com.au" style="color:var(--saffron)">info@hkdivinestore.com.au</a></span></div>
       </div>
-
       <div class="info-card">
-        <div class="info-icon">📞</div>
-        <div>
-          <strong>Phone</strong>
-          <span><a href="tel:+61300000000" style="color:var(--saffron)">+61 3 0000 0000</a><br><small>Mon–Fri, 9am–5pm AEST</small></span>
-        </div>
+        <div class="info-icon">◎</div>
+        <div><strong>Phone</strong><span><a href="tel:+61300000000" style="color:var(--saffron)">+61 3 0000 0000</a><br><small>Mon–Fri · 9am–5pm AEST</small></span></div>
       </div>
-
       <div class="info-card" id="shipping">
         <div class="info-icon">📦</div>
-        <div>
-          <strong>Shipping</strong>
-          <span>Australia &amp; New Zealand<br>Flat rate A$9.95 · Free over A$120<br>3–7 business days standard delivery</span>
-        </div>
+        <div><strong>Shipping</strong><span>Australia &amp; New Zealand<br>Flat rate A$9.95 · Free over A$120<br>3–7 business days standard</span></div>
       </div>
-
       <div class="info-card">
-        <div class="info-icon">🛕</div>
-        <div>
-          <strong>Hare Krishna Temple Melbourne</strong>
-          <span>197 Danks Street, Albert Park VIC 3206<br><a href="https://harekrishnamelbourne.com.au" target="_blank" style="color:var(--saffron)">harekrishnamelbourne.com.au</a></span>
-        </div>
+        <div class="info-icon">◇</div>
+        <div><strong>Our Seva Promise</strong><span>All items priced at cost only — covering sourcing &amp; shipping. Zero profit kept. Pure service to the Vaishnava community.</span></div>
       </div>
 
-      <!-- FAQ -->
       <div style="margin-top:1.5rem;">
         <h3 style="font-size:1rem;margin-bottom:1rem;font-family:'Cinzel',serif;letter-spacing:.3px;">Common Questions</h3>
-
-        <details style="margin-bottom:.75rem;background:var(--cream);border-radius:var(--radius-sm);padding:.9rem;cursor:pointer;">
+        <details style="margin-bottom:.75rem;background:var(--cream);border-radius:12px;padding:.9rem;cursor:pointer;">
           <summary style="font-weight:700;font-size:.88rem;list-style:none;display:flex;justify-content:space-between;">How long does shipping take? <span>+</span></summary>
-          <p style="margin-top:.6rem;font-size:.83rem;color:var(--text-medium);line-height:1.6;">Standard shipping within Australia takes 3–7 business days. New Zealand orders take 7–14 business days. Express options are available at checkout.</p>
+          <p style="margin-top:.6rem;font-size:.83rem;color:var(--text-medium);line-height:1.6;">Australia: 3–7 business days. New Zealand: 7–14 business days. Express options available at checkout.</p>
         </details>
-
-        <details style="margin-bottom:.75rem;background:var(--cream);border-radius:var(--radius-sm);padding:.9rem;cursor:pointer;">
+        <details style="margin-bottom:.75rem;background:var(--cream);border-radius:12px;padding:.9rem;cursor:pointer;">
           <summary style="font-weight:700;font-size:.88rem;list-style:none;display:flex;justify-content:space-between;">Do you accept returns? <span>+</span></summary>
-          <p style="margin-top:.6rem;font-size:.83rem;color:var(--text-medium);line-height:1.6;">Yes! We accept returns within 14 days of delivery for unused items in original condition. Simply contact us and we'll arrange it. Books are non-returnable once opened.</p>
+          <p style="margin-top:.6rem;font-size:.83rem;color:var(--text-medium);line-height:1.6;">Yes — within 14 days for unused items in original condition. Contact us to arrange. Books are non-returnable once opened.</p>
         </details>
-
-        <details style="margin-bottom:.75rem;background:var(--cream);border-radius:var(--radius-sm);padding:.9rem;cursor:pointer;">
-          <summary style="font-weight:700;font-size:.88rem;list-style:none;display:flex;justify-content:space-between;">How are donations used? <span>+</span></summary>
-          <p style="margin-top:.6rem;font-size:.83rem;color:var(--text-medium);line-height:1.6;">All donations go directly to Hare Krishna Temple Melbourne to support temple programs, prasad distribution, and devotees in need. We operate on zero personal profit.</p>
+        <details style="margin-bottom:.75rem;background:var(--cream);border-radius:12px;padding:.9rem;cursor:pointer;">
+          <summary style="font-weight:700;font-size:.88rem;list-style:none;display:flex;justify-content:space-between;">Why are your prices so low? <span>+</span></summary>
+          <p style="margin-top:.6rem;font-size:.83rem;color:var(--text-medium);line-height:1.6;">Because we charge only what it costs us to source and ship each item. This is a seva project — no one profits. Every devotee deserves access to quality spiritual goods.</p>
         </details>
-
-        <details style="background:var(--cream);border-radius:var(--radius-sm);padding:.9rem;cursor:pointer;">
-          <summary style="font-weight:700;font-size:.88rem;list-style:none;display:flex;justify-content:space-between;">Can I collect in person? <span>+</span></summary>
-          <p style="margin-top:.6rem;font-size:.83rem;color:var(--text-medium);line-height:1.6;">Yes! Local collection from Point Cook is available. Please contact us to arrange a time before ordering.</p>
+        <details style="background:var(--cream);border-radius:12px;padding:.9rem;cursor:pointer;">
+          <summary style="font-weight:700;font-size:.88rem;list-style:none;display:flex;justify-content:space-between;">Can I collect locally? <span>+</span></summary>
+          <p style="margin-top:.6rem;font-size:.83rem;color:var(--text-medium);line-height:1.6;">Yes! Local collection from Point Cook is available. Please contact us before placing an order to arrange a time.</p>
         </details>
       </div>
     </div>
@@ -168,28 +128,18 @@
   </div>
 </div>
 
-<!-- FOOTER -->
 <footer>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <div class="nav-logo">
-          <svg width="38" height="38" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-            <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(30 50 50)"/>
-            <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(90 50 50)"/>
-            <ellipse cx="50" cy="65" rx="7" ry="20" fill="#FF8C00" transform="rotate(150 50 50)"/>
-            <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(0 50 50)"/>
-            <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(72 50 50)"/>
-            <ellipse cx="50" cy="62" rx="7" ry="22" fill="#FFB347" transform="rotate(144 50 50)"/>
-            <circle cx="50" cy="50" r="11" fill="#D4AF37"/>
-            <text x="50" y="55" text-anchor="middle" font-size="11" fill="#8B3A00" font-family="serif">ॐ</text>
-          </svg>
+        <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.9rem;">
+          <img src="assets/lotus-logo.svg" alt="Lotus" width="42" height="42">
           <div class="logo-text">
-            <span class="logo-name">Hare Krishna Divine Store</span>
-            <span class="logo-sub">Point Cook · VIC · Australia</span>
+            <span class="logo-name" style="color:#FF9933;">Hare Krishna Divine Store</span>
+            <span class="logo-sub" style="color:rgba(255,255,255,.4);">Pure Seva · Point Cook · Australia</span>
           </div>
         </div>
-        <p>All proceeds support Hare Krishna Temple Melbourne and devotees in need.</p>
+        <p>Pure seva store — items at cost for the Vaishnava community. Zero profit retained.</p>
       </div>
       <div class="footer-col"><h4>Shop</h4><ul>
         <li><a href="shop.html?cat=books">Sacred Books</a></li>
@@ -202,21 +152,18 @@
         <li><a href="shop.html?cat=spices">Spices &amp; Prasad</a></li>
       </ul></div>
       <div class="footer-col"><h4>Info</h4><ul>
-        <li><a href="about.html">Our Mission</a></li>
+        <li><a href="about.html">Our Seva</a></li>
         <li><a href="contact.html">Contact Us</a></li>
-        <li><a href="contact.html#shipping">Shipping Info</a></li>
+        <li><a href="contact.html#shipping">Shipping</a></li>
         <li><a href="cart.html">My Cart</a></li>
       </ul></div>
       <div class="footer-col"><h4>Contact</h4><ul>
         <li><a href="mailto:info@hkdivinestore.com.au">info@hkdivinestore.com.au</a></li>
         <li><a href="contact.html">Point Cook, VIC 3030</a></li>
-        <li style="margin-top:.75rem"><a href="https://harekrishnamelbourne.com.au" target="_blank">🛕 Temple Melbourne</a></li>
       </ul></div>
     </div>
-    <div class="footer-mantra">🙏 Hare Krishna Hare Krishna · Krishna Krishna Hare Hare · Hare Rama Hare Rama · Rama Rama Hare Hare 🙏</div>
-    <div class="footer-bottom">
-      <span>© 2025 Hare Krishna Divine Store · Non-Profit</span>
-    </div>
+    <div class="footer-mantra">◈ &nbsp; Hare Krishna Hare Krishna · Krishna Krishna Hare Hare · Hare Rama Hare Rama · Rama Rama Hare Hare &nbsp; ◈</div>
+    <div class="footer-bottom"><span>© 2025 Hare Krishna Divine Store</span><span>Pure Seva · Zero Profit · For the Vaishnava Community</span></div>
   </div>
 </footer>
 
